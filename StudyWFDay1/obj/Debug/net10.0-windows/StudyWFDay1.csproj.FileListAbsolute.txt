@@ -1,0 +1,17 @@
+C:\Users\Pc\source\repos\StudyWFDay1\StudyWFDay1\bin\Debug\net10.0-windows\StudyWFDay1.exe
+C:\Users\Pc\source\repos\StudyWFDay1\StudyWFDay1\bin\Debug\net10.0-windows\StudyWFDay1.deps.json
+C:\Users\Pc\source\repos\StudyWFDay1\StudyWFDay1\bin\Debug\net10.0-windows\StudyWFDay1.runtimeconfig.json
+C:\Users\Pc\source\repos\StudyWFDay1\StudyWFDay1\bin\Debug\net10.0-windows\StudyWFDay1.dll
+C:\Users\Pc\source\repos\StudyWFDay1\StudyWFDay1\bin\Debug\net10.0-windows\StudyWFDay1.pdb
+C:\Users\Pc\source\repos\StudyWFDay1\StudyWFDay1\obj\Debug\net10.0-windows\StudyWFDay1.csproj.GenerateResource.cache
+C:\Users\Pc\source\repos\StudyWFDay1\StudyWFDay1\obj\Debug\net10.0-windows\StudyWFDay1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc\source\repos\StudyWFDay1\StudyWFDay1\obj\Debug\net10.0-windows\StudyWFDay1.AssemblyInfoInputs.cache
+C:\Users\Pc\source\repos\StudyWFDay1\StudyWFDay1\obj\Debug\net10.0-windows\StudyWFDay1.AssemblyInfo.cs
+C:\Users\Pc\source\repos\StudyWFDay1\StudyWFDay1\obj\Debug\net10.0-windows\StudyWFDay1.csproj.CoreCompileInputs.cache
+C:\Users\Pc\source\repos\StudyWFDay1\StudyWFDay1\obj\Debug\net10.0-windows\StudyWFDay1.dll
+C:\Users\Pc\source\repos\StudyWFDay1\StudyWFDay1\obj\Debug\net10.0-windows\refint\StudyWFDay1.dll
+C:\Users\Pc\source\repos\StudyWFDay1\StudyWFDay1\obj\Debug\net10.0-windows\StudyWFDay1.pdb
+C:\Users\Pc\source\repos\StudyWFDay1\StudyWFDay1\obj\Debug\net10.0-windows\StudyWFDay1.genruntimeconfig.cache
+C:\Users\Pc\source\repos\StudyWFDay1\StudyWFDay1\obj\Debug\net10.0-windows\ref\StudyWFDay1.dll
+C:\Users\Pc\source\repos\StudyWFDay1\StudyWFDay1\obj\Debug\net10.0-windows\StudyWFDay1.Properties.Resources.resources
+C:\Users\Pc\source\repos\StudyWFDay1\StudyWFDay1\obj\Debug\net10.0-windows\StudyWFDay1.Dijkstra.resources
